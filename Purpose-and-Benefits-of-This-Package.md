@@ -7,9 +7,9 @@ We created these packages to integrate with the Common Hosted Single Sign-On ([C
 <br />
 
 > [!IMPORTANT] 
-> These packages do not replicate the functionality of the [CSS] service.  
+> These packages do not replicate the functionality of the [CSS] service or the provided [example apps].  
 > They integrate the service into our own applications to meet our unique needs.  
-> The CITZ IMB Common Code team created and maintains these packages.  
+> The [CITZ IMB Common Code] team created and maintains these packages.  
 
 ---
 
@@ -17,7 +17,10 @@ We created these packages to integrate with the Common Hosted Single Sign-On ([C
 
 # `Benefits of Using Our Packages for SSO Integration`
 
-In our continuous effort to enhance the security, efficiency, and maintainability of our React/Express applications, we've developed custom npm packages tailored for Common Hosted Single Sign-On ([CSS]) integration. These packages are crafted with the unique needs of our products in mind, with a focus on CITZ IMB products to start, and offering the following advantages over using the provided [example apps].
+In our continuous effort to enhance the security, efficiency, and maintainability of our React/Express applications, we've developed custom npm packages tailored for Common Hosted Single Sign-On ([CSS]) integration. 
+
+> [!NOTE]
+> Our packages are intentionally designed to cater specifically to the unique requirements of our products in CITZ. We place a particular emphasis on addressing the needs of CITZ IMB products initially.
 
 <br />
 
@@ -76,3 +79,4 @@ By adopting our custom npm packages for SSO integration, we're leveraging the un
 
 [CSS]: https://bcgov.github.io/sso-requests
 [example apps]: https://github.com/bcgov/keycloak-example-apps
+[CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
