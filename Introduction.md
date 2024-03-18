@@ -28,7 +28,7 @@ This npm package offers a seamless integration solution for React applications r
 <br />
 
 - Built for a NodeJS:20 Express API.
-- For SSO Gold Standard with usecase set as `Browser Login and Service Account`.
+- For [CSS] Gold Standard with usecase set as `Browser Login and Service Account`.
 - Works with Vanilla JavaScript or TypeScript 5. [![JavaScript](https://img.shields.io/badge/-F7DF1E?logo=javascript&logoColor=000)](https://www.javascript.com/) [![TypeScript](https://img.shields.io/badge/-3178C6?logo=typescript&logoColor=ffffff)](https://www.typescriptlang.org/)  
 - For use with [@bcgov/citz-imb-sso-react]
 
