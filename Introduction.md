@@ -1,12 +1,5 @@
 # `Introduction`
 
-> [!NOTE]
-> This documentation is temporarily held here until we can transfer it to [DevHub].
-
-[DevHub]: https://developer.gov.bc.ca/
-
----
-
 [![Lifecycle:Experimental](https://img.shields.io/badge/Lifecycle-Experimental-339999)](Redirect-URL)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
