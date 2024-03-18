@@ -18,11 +18,13 @@ This npm package offers a seamless integration solution for React applications r
 <br />
 
 > [!IMPORTANT] 
-> This package does not replicate the functionality of the [CSS] service or the provided [example apps].  
-> We integrate the service into our own applications to meet our unique needs.  
-> The [CITZ IMB Common Code] team created and maintains this package. 
+> This package does not replicate the functionality of the [CSS] service or the provided [example apps].   
+> The [CITZ IMB Common Code] team created and maintains this package.  
+> Read more about the [Purpose and Benefits of This Package].
 
 ---
+
+### `Links and Stats`
 
 [GitHub Repository] - See how we developed the package.  
 [NPM Package] - Install the package.  
@@ -38,3 +40,4 @@ This npm package offers a seamless integration solution for React applications r
 [NPM Package]: https://www.npmjs.com/package/@bcgov/citz-imb-sso-express
 [example apps]: https://github.com/bcgov/keycloak-example-apps
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
+[Purpose and Benefits of This Package]: https://github.com/bcgov/citz-imb-sso-express/wiki/Purpose-and-Benefits-of-This-Package
