@@ -1,0 +1,39 @@
+# `Introduction`
+
+> [!NOTE]
+> This documentation is temporarily held here until we can transfer it to [DevHub].
+
+[DevHub]: https://developer.gov.bc.ca/
+
+---
+
+[![Lifecycle:Experimental](https://img.shields.io/badge/Lifecycle-Experimental-339999)](Redirect-URL)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+
+![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+[![NodeJS](https://img.shields.io/badge/Node.js_20-43853D?style=for-the-badge&logo=node.js&logoColor=white)](NodeJS)
+[![Typescript](https://img.shields.io/badge/TypeScript_5-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](Typescript)
+[![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)](Express)
+
+[![GitHub release](https://img.shields.io/github/release/bcgov/citz-imb-sso-express)](https://GitHub.com/bcgov/citz-imb-sso-express/releases/)  
+[![Npm package total downloads](https://badgen.net/npm/dt/@bcgov/citz-imb-sso-express)](https://www.npmjs.com/package/@bcgov/citz-imb-sso-express)  
+[![GitHub stars](https://img.shields.io/github/stars/bcgov/citz-imb-sso-express.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/bcgov/citz-imb-sso-express/stargazers/)  
+
+This npm package offers a seamless integration solution for React applications requiring authentication through the B.C. government's Single Sign-On SSO [CSS] service. Designed with ease of use in mind, this package abstracts the complexity of handling SSO protocols, providing developers with simple, high-level APIs to facilitate secure user authentication and authorization within their applications. By leveraging this package, developers can quickly implement a robust authentication flow, ensuring that their React applications are securely integrated with the B.C. government's standardized identity management system, thereby enhancing user experience and ensuring compliance with government security standards.
+
+[CITZ IMB Common Code Showcase] `(Coming soon)`  
+[GitHub Repository] - See how we coded the package.  
+[NPM Package] - Install the package.  
+
+<br />
+
+- Built for a NodeJS:20 Express API.
+- For SSO Gold Standard with usecase set as `Browser Login and Service Account`.
+- Works with Vanilla JavaScript or TypeScript 5. [![JavaScript](https://img.shields.io/badge/-F7DF1E?logo=javascript&logoColor=000)](https://www.javascript.com/) [![TypeScript](https://img.shields.io/badge/-3178C6?logo=typescript&logoColor=ffffff)](https://www.typescriptlang.org/)  
+- For use with [@bcgov/citz-imb-sso-react]
+
+[CSS]: https://bcgov.github.io/sso-requests
+[@bcgov/citz-imb-sso-react]: https://github.com/bcgov/citz-imb-sso-react
+[GitHub Repository]: https://github.com/bcgov/citz-imb-sso-express
+[NPM Package]: https://www.npmjs.com/package/@bcgov/citz-imb-sso-express
+[CITZ IMB Common Code Showcase]: https://github.com/bcgov/citz-imb-common-code
