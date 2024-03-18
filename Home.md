@@ -1,7 +1,9 @@
 > [!NOTE]
-> This documentation is temporarily held here until we can transfer it to [DevHub].
+> This documentation is temporarily held here until we can transfer it to [DevHub powered by Backstage].  
+> Some information may be incorrect or missing while we finalize our documentation.  
+> For assistance or questions please contact the [CITZ IMB Common Code] team.
 
-[DevHub]: https://developer.gov.bc.ca/
+[DevHub powered by Backstage]: https://developer.gov.bc.ca/
 
 ---
 
@@ -9,3 +11,6 @@
 
 - [Introduction](https://github.com/bcgov/citz-imb-sso-express/wiki/Introduction)
 
+
+<!-- Link References -->
+[CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
