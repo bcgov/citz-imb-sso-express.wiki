@@ -28,4 +28,6 @@ import {
 
 <br />
 
-[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
+[Previous Page - Initialization Options](https://github.com/bcgov/citz-imb-sso-express/wiki/7-Initialization-Options)  
+[Next Page - TypeScript Types](https://github.com/bcgov/citz-imb-sso-express/wiki/9-TypeScript-Types)
