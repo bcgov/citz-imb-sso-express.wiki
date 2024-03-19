@@ -66,4 +66,6 @@ Access user information from the `user` object (of type `SSOUser`) which can be 
 
 <br />
 
-[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
+[Previous Page - Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/5-Protecting-a-Route)  
+[Next Page - Initialization Options](https://github.com/bcgov/citz-imb-sso-express/wiki/7-Initialization-Options)
