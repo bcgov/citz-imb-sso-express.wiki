@@ -13,5 +13,9 @@ You can visit the page on [NPM] to see other versions of the package. Latest ver
 [![GitHub release](https://img.shields.io/github/release/bcgov/citz-imb-kc-css-api)](https://GitHub.com/bcgov/citz-imb-sso-express/releases/)  
 [![Npm package total downloads](https://badgen.net/npm/dt/@bcgov/citz-imb-kc-express)](https://www.npmjs.com/package/@bcgov/citz-imb-sso-express)  
 
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+
 <!-- Link References -->
 [NPM]: https://www.npmjs.com/package/@bcgov/citz-imb-sso-express
