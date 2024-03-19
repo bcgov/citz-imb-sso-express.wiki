@@ -25,3 +25,7 @@ import {
   GithubIdentityProvider, // Used for more efficient login.
 } from '@bcgov/citz-imb-sso-express';
 ```
+
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
