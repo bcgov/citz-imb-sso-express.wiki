@@ -38,6 +38,10 @@ if (hasRoles(user, ['Member', 'Verified'], { requireAllRoles: false })) // Do So
 
 Access user information from the `user` object (of type `SSOUser`) which can be accessed from the request object (commonly `req`) of a controller function that is protected by the `protectedRoute` middleware function.
 
+```JavaScript
+const user = req?.user;
+```
+
 ### `Example user object:`
 
 ```JSON
