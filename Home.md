@@ -15,6 +15,7 @@
 - [Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/4-Environment-Variables)
 - [Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/5-Protecting-a-Route)
 - [Getting User Information](https://github.com/bcgov/citz-imb-sso-express/wiki/6-Getting-User-Information)
+- [Initialization Options](https://github.com/bcgov/citz-imb-sso-express/wiki/7-Initialization-Options)
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
