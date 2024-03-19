@@ -35,7 +35,8 @@ This npm package offers a seamless integration solution for React applications r
 
 <br />
 
-[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
+[Next Page - Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/2-Installing-the-Package)
 
 <!-- Link References -->
 [CSS]: https://bcgov.github.io/sso-requests
