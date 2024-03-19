@@ -85,4 +85,6 @@ declare global {
 
 <br />
 
-[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
+[Previous Page - Module Exports](https://github.com/bcgov/citz-imb-sso-express/wiki/8-Module-Exports)  
+[Next Page - Authentication Flow](https://github.com/bcgov/citz-imb-sso-express/wiki/b1-Authentication-Flow)
