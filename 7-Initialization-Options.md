@@ -24,3 +24,7 @@ sso(app, SSO_OPTIONS);
 
 > [!TIP]
 > Use this to add a user to your database upon first login and then update fields such as last login upon subsequent logins.
+
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
