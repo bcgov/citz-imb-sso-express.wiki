@@ -9,9 +9,9 @@
 
 ## `Table of Contents`
 
-- [Introduction](https://github.com/bcgov/citz-imb-sso-express/wiki/Introduction)
-- [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/Intalling-the-Package)
-- [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/Quick-Start-Guide)
+- [Introduction](https://github.com/bcgov/citz-imb-sso-express/wiki/1)-Introduction)
+- [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/2)-Intalling-the-Package)
+- [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/3)-Quick-Start-Guide)
 
 
 <!-- Link References -->
