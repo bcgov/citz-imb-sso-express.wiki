@@ -30,5 +30,9 @@ sso(app);
 
 Add the required environment variables from the [Environment Variables] section.
 
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+
 <!-- Link References -->
 [Environment Variables]: https://github.com/bcgov/citz-imb-sso-express/wiki/4-Environment-Variables
