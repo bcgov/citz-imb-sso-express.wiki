@@ -13,7 +13,7 @@
 - [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/2-Intalling-the-Package)
 - [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/3-Quick-Start-Guide)
 - [Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/4-Environment-Variables)
-
+- [Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/5-Protecting-a-Route)
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
