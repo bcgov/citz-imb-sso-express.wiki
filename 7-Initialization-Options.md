@@ -27,4 +27,6 @@ sso(app, SSO_OPTIONS);
 
 <br />
 
-[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
+[Previous Page - Getting User Information](https://github.com/bcgov/citz-imb-sso-express/wiki/6-Getting-User-Information)  
+[Next Page - Module Exports](https://github.com/bcgov/citz-imb-sso-express/wiki/8-Module-Exports)
