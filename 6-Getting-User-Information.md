@@ -63,3 +63,7 @@ Access user information from the `user` object (of type `SSOUser`) which can be 
 
 <!-- Link References -->
 [SSO Keycloak Wiki - Identity Provider Attribute Mapping]: https://github.com/bcgov/sso-keycloak/wiki/Identity-Provider-Attribute-Mapping
+
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
