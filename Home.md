@@ -11,6 +11,7 @@
 
 - [Introduction](https://github.com/bcgov/citz-imb-sso-express/wiki/Introduction)
 - [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/Intalling-the-Package)
+- [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/Quick-Start-Guide)
 
 
 <!-- Link References -->
