@@ -32,7 +32,9 @@ Add the required environment variables from the [Environment Variables] section.
 
 <br />
 
-[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
+[Previous Page - Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/2-Installing-the-Package)  
+[Next Page - Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/4-Environment-Variables)
 
 <!-- Link References -->
 [Environment Variables]: https://github.com/bcgov/citz-imb-sso-express/wiki/4-Environment-Variables
