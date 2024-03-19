@@ -16,3 +16,7 @@ VERBOSE_DEBUG= # (optional) Set to 'true' to get extra details from DEBUG.
 SM_LOGOUT_URL= # (optional) Site minder logout url, see default value below.
 # https://logontest7.gov.bc.ca/clp-cgi/logoff.cgi
 ```
+
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
