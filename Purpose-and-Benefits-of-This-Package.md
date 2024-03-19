@@ -75,7 +75,11 @@ Our custom packages push the boundaries of what's possible with SSO integration:
 
 By adopting our custom npm packages for SSO integration, we're leveraging the unique advantages they bring to our React/Express applications. This approach allows us to harness a solution that is not only secure and efficient but also thoughtfully tailored to complement the specific needs and objectives of our projects.
 
-<!-- Reference links -->
+<br />
+
+[Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)
+
+<!-- Link References -->
 
 [CSS]: https://bcgov.github.io/sso-requests
 [example apps]: https://github.com/bcgov/keycloak-example-apps
