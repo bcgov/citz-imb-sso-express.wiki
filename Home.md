@@ -17,6 +17,7 @@
 - [Getting User Information](https://github.com/bcgov/citz-imb-sso-express/wiki/6-Getting-User-Information)
 - [Initialization Options](https://github.com/bcgov/citz-imb-sso-express/wiki/7-Initialization-Options)
 - [Module Exports](https://github.com/bcgov/citz-imb-sso-express/wiki/8-Module-Exports)
+- [TypeScript Types](https://github.com/bcgov/citz-imb-sso-express/wiki/9-TypeScript-Types)
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
