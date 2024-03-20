@@ -9,16 +9,16 @@
 
 ## `Table of Contents`
 
-- [Introduction](https://github.com/bcgov/citz-imb-sso-express/wiki/1-Introduction)
-- [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/2-Intalling-the-Package)
-- [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/3-Quick-Start-Guide)
-- [Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/4-Environment-Variables)
-- [Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/5-Protecting-a-Route)
-- [Getting User Information](https://github.com/bcgov/citz-imb-sso-express/wiki/6-Getting-User-Information)
-- [Initialization Options](https://github.com/bcgov/citz-imb-sso-express/wiki/7-Initialization-Options)
-- [Module Exports](https://github.com/bcgov/citz-imb-sso-express/wiki/8-Module-Exports)
-- [TypeScript Types](https://github.com/bcgov/citz-imb-sso-express/wiki/9-TypeScript-Types)
-- [Authentication Flow](https://github.com/bcgov/citz-imb-sso-express/wiki/b1-Authentication-Flow)
+- [Introduction](https://github.com/bcgov/citz-imb-sso-express/wiki/01-Introduction)
+- [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/02-Intalling-the-Package)
+- [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/03-Quick-Start-Guide)
+- [Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/04-Environment-Variables)
+- [Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/05-Protecting-a-Route)
+- [Getting User Information](https://github.com/bcgov/citz-imb-sso-express/wiki/06-Getting-User-Information)
+- [Initialization Options](https://github.com/bcgov/citz-imb-sso-express/wiki/07-Initialization-Options)
+- [Module Exports](https://github.com/bcgov/citz-imb-sso-express/wiki/08-Module-Exports)
+- [TypeScript Types](https://github.com/bcgov/citz-imb-sso-express/wiki/09-TypeScript-Types)
+- [Authentication Flow](https://github.com/bcgov/citz-imb-sso-express/wiki/10-Authentication-Flow)
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
