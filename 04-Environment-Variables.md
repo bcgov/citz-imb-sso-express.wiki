@@ -20,5 +20,5 @@ SM_LOGOUT_URL= # (optional) Site minder logout url, see default value below.
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
-[Previous Page - Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/3-Quick-Start-Guide)  
-[Next Page - Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/5-Protecting-a-Route)
+[Previous Page - Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/03-Quick-Start-Guide)  
+[Next Page - Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/05-Protecting-a-Route)
