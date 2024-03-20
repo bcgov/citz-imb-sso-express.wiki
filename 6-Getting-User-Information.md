@@ -2,7 +2,7 @@
 
 ## `Checking if the user has a role`
 
-You can check if the user has a role within a controller function that is protected by the `protectedRoute` middleware function.  
+You can check if the user has a role or roles within a controller function that is protected by the `protectedRoute` middleware function.  
 Add import for `hasRoles` to your controller file.
 
 ```JavaScript
