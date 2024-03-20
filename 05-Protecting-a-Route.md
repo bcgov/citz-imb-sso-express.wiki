@@ -59,5 +59,5 @@ app.use("/vote", protectedRoute(['Member', 'Verified'], { requireAllRoles: false
 <br />
 
 [Return Home](https://github.com/bcgov/citz-imb-sso-express/wiki)  
-[Previous Page - Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/4-Environment-Variables)  
-[Next Page - Getting User Information](https://github.com/bcgov/citz-imb-sso-express/wiki/6-Getting-User-Information)
+[Previous Page - Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/04-Environment-Variables)  
+[Next Page - Getting User Information](https://github.com/bcgov/citz-imb-sso-express/wiki/06-Getting-User-Information)
