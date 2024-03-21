@@ -17,7 +17,7 @@ import {
   SSOGithubUser, // User types specific to Github users.
   SSOOptions, // Type of optional second parameter for sso()
   ProtectedRouteOptions, // Type of optional second parameter for protectedRoute()
-  HasRolesOptions, // Type of optional second parameter for user?.hasRoles()
+  HasRolesOptions, // Type of optional second parameter for req?.user?.hasRoles()
   IdentityProvider, // Combined type for identity providers.
   IdirIdentityProvider, // Used for more efficient login.
   BceidIdentityProvider, // Used for more efficient login.
