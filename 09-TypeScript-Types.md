@@ -22,6 +22,7 @@ type SSOUser = BaseSSOUser & {
     first_name: string;
     last_name: string;
     originalData: OriginalSSOUser;
+    hasRoles: (roles: string[], options?: HasRolesOptions) => boolean;
 };
 
 type OriginalSSOUser = BaseSSOUser & SSOIdirUser & SSOBCeIDUser & SSOGithubUser;
