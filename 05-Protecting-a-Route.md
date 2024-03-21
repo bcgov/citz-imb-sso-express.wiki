@@ -54,7 +54,7 @@ app.use("/vote", protectedRoute(['Member', 'Verified'], { requireAllRoles: false
 > If you wish to require only one of a list of roles, add the options parameter with `requireAllRoles` property set to `false`.
 
 > [!TIP]
-> You can also check if the user has a role within the controller function by importing and using the `hasRole` function.
+> You can also check if the user has a role within the controller function by importing and using the `hasRoles` function.
 
 <br />
 
