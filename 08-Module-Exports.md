@@ -6,7 +6,6 @@ These are the functions and types exported by the package.
 import {
   sso, // Initializes the sso service in your express app.
   protectedRoute, // Middleware function used for authentication and authorization.
-  hasRoles, // Utility function used to return a boolean if user has specified roles.
 } from '@bcgov/citz-imb-sso-express';
 
 // TypeScript Types:
@@ -18,7 +17,7 @@ import {
   SSOGithubUser, // User types specific to Github users.
   SSOOptions, // Type of optional second parameter for sso()
   ProtectedRouteOptions, // Type of optional second parameter for protectedRoute()
-  HasRolesOptions, // Type of optional third parameter for hasRoles()
+  HasRolesOptions, // Type of optional second parameter for user?.hasRoles()
   IdentityProvider, // Combined type for identity providers.
   IdirIdentityProvider, // Used for more efficient login.
   BceidIdentityProvider, // Used for more efficient login.
