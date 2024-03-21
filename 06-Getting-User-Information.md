@@ -3,24 +3,21 @@
 ## `Checking if the user has a role`
 
 You can check if the user has a role or roles within a controller function that is protected by the `protectedRoute` middleware function.  
-Add import for `hasRoles` to your controller file.
 
 ```JavaScript
-import { hasRoles } from '@bcgov/citz-imb-sso-express';
-
 // ... inside controller function v
 
 const user = req?.user;
 
 // User must have 'Admin' role.
-if (hasRoles(user, ['Admin'])) // Do something...
+if (user?.hasRoles(['Admin'])) // Do something...
 
 // Users must have BOTH 'Member' and 'Commenter' roles.
 // requireAllRoles option is true by default.
-if (hasRoles(user, ['Member', 'Commenter'])) // Do something...
+if (user?.hasRoles(['Member', 'Commenter'])) // Do something...
 
 // Users must have EITHER 'Member' or 'Verified' role.
-if (hasRoles(user, ['Member', 'Verified'], { requireAllRoles: false })) // Do Something...
+if (user?.hasRoles(['Member', 'Verified'], { requireAllRoles: false })) // Do Something...
 ```
 
 > [!NOTE]
