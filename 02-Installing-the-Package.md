@@ -10,8 +10,8 @@ npm install @bcgov/citz-imb-sso-express
 
 You can visit the page on [NPM] to see other versions of the package. Latest version and downloads shown below.
 
-[![GitHub release](https://img.shields.io/github/release/bcgov/citz-imb-kc-css-api)](https://GitHub.com/bcgov/citz-imb-sso-express/releases/)  
-[![Npm package total downloads](https://badgen.net/npm/dt/@bcgov/citz-imb-kc-express)](https://www.npmjs.com/package/@bcgov/citz-imb-sso-express)  
+[![GitHub release](https://img.shields.io/github/release/bcgov/citz-imb-sso-express)](https://GitHub.com/bcgov/citz-imb-sso-express/releases/)  
+[![Npm package total downloads](https://badgen.net/npm/dt/@bcgov/citz-imb-sso-express)](https://www.npmjs.com/package/@bcgov/citz-imb-sso-express)  
 
 <br />
 
