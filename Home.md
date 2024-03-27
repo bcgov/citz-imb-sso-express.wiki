@@ -10,7 +10,7 @@
 ## `Table of Contents`
 
 - [Introduction](https://github.com/bcgov/citz-imb-sso-express/wiki/01-Introduction)
-- [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/02-Intalling-the-Package)
+- [Installing the Package](https://github.com/bcgov/citz-imb-sso-express/wiki/02-Installing-the-Package)
 - [Quick Start Guide](https://github.com/bcgov/citz-imb-sso-express/wiki/03-Quick-Start-Guide)
 - [Environment Variables](https://github.com/bcgov/citz-imb-sso-express/wiki/04-Environment-Variables)
 - [Protecting a Route](https://github.com/bcgov/citz-imb-sso-express/wiki/05-Protecting-a-Route)
