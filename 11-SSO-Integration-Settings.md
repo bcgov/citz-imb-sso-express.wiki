@@ -8,7 +8,9 @@ If you're looking for the `SSO_CLIENT_ID`, `SSO_CLIENT_SECRET`, or `SSO_AUTH_SER
 
 - The `Usecase` must be set to `Browser Login and Service Account`.
 - Set the `Redirect URIs` for `Development`, and `Test` environments as the `FRONTEND_URL` and `BACKEND_URL` env values followed by `/*`.
-- Set the `Redirect URIs` for `Production` environment as the `FRONTEND_URL` and `BACKEND_URL` env values where `BACKEND_URL` is followed by `/auth/login/callback` as well as a second `BACKEND_URL` value followed by `/auth/logout/callback`.
+- Set the `Redirect URIs` for `Production` environment as the `FRONTEND_URL` and `BACKEND_URL` env values  
+where `BACKEND_URL` is followed by `/auth/login/callback`  
+as well as a second `BACKEND_URL` value followed by `/auth/logout/callback`.
 
 <br />
 
