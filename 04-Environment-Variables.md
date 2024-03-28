@@ -13,8 +13,10 @@ SSO_AUTH_SERVER_URL= # SSO auth URL, see example below.
 
 DEBUG= # (optional) Set to 'true' to get useful debug statements in api console.
 VERBOSE_DEBUG= # (optional) Set to 'true' to get extra details from DEBUG.
-SM_LOGOUT_URL= # (optional) Site minder logout url, see default value below.
-# https://logontest7.gov.bc.ca/clp-cgi/logoff.cgi
+COOKIE_DOMAIN= # (optional) The domain for the refresh_token cookie.
+# By default, if FRONTEND_URL includes 'localhost' the value is set to 'localhost', otherwise it is set to '.gov.bc.ca'
+SM_LOGOUT_URL= # (optional) Site minder logout url.
+# By default, set to 'https://logontest7.gov.bc.ca/clp-cgi/logoff.cgi'
 ```
 
 <br />
