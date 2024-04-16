@@ -45,3 +45,18 @@ $ npm run bump:minor
 # Updates the version in package.json by major before a release.
 $ npm run bump:major
 ```
+
+```bash
+# Run suites of unit and integration tests from the `__tests__` directory.
+$ npm run test
+```
+
+```bash
+# Run suites of unit and integration tests and get a coverage report.
+$ npm run coverage
+```
+
+```bash
+# Run suites of unit and integration tests and get a coverage report, then open it in the browser.
+$ npm run coverage:open
+```
