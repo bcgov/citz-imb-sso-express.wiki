@@ -8,6 +8,7 @@ BACKEND_URL= # URL of the backend application.
 
 SSO_CLIENT_ID= # SSO Integration client_id.
 SSO_CLIENT_SECRET= # SSO Integration client_secret.
+
 SSO_AUTH_SERVER_URL= # SSO Integration auth URL.
 # By default, set to 'https://dev.loginproxy.gov.bc.ca/auth/realms/standard/protocol/openid-connect'.
 
