@@ -9,8 +9,8 @@
 
 ## `Table of Contents`
 
-- [Scripts]()
-- [Directory Structure]()
+- [Directory Structure](https://github.com/bcgov/citz-imb-sso-express/wiki/Directory+Structure)
+- [Scripts](https://github.com/bcgov/citz-imb-sso-express/wiki/Scripts)
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
