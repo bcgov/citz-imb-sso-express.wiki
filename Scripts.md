@@ -33,17 +33,38 @@ $ npm run pack
 
 ```bash
 # Updates the version in package.json by patch before a release.
+# Do NOT use this script, instead use the "Create Release" workflow.
 $ npm run bump:patch
 ```
 
 ```bash
 # Updates the version in package.json by minor before a release.
+# Do NOT use this script, instead use the "Create Release" workflow.
 $ npm run bump:minor
 ```
 
 ```bash
 # Updates the version in package.json by major before a release.
+# Do NOT use this script, instead use the "Create Release" workflow.
 $ npm run bump:major
+```
+
+```bash
+# Updates the version in package.json by adding the `-beta` suffix or incrementing it.
+# Do NOT use this script, instead use the "Create Release" workflow.
+$ npm run tag:beta
+```
+
+```bash
+# Updates the version in package.json by adding the `-rc` suffix or incrementing it.
+# Do NOT use this script, instead use the "Create Release" workflow.
+$ npm run tag:rc
+```
+
+```bash
+# Updates the version in package.json by removing tags such as `-beta`.
+# Do NOT use this script, instead use the "Create Release" workflow.
+$ npm run remove-tag
 ```
 
 ```bash
