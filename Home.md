@@ -9,7 +9,7 @@
 
 ## `Table of Contents`
 
-- [Directory Structure](https://github.com/bcgov/citz-imb-sso-express/wiki/Directory+Structure)
+- [Directory Structure](https://github.com/bcgov/citz-imb-sso-express/wiki/Directory-Structure)
 - [Scripts](https://github.com/bcgov/citz-imb-sso-express/wiki/Scripts)
 
 <!-- Link References -->
