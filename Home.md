@@ -9,8 +9,8 @@
 
 ## `Table of Contents`
 
-- [Directory Structure](https://github.com/bcgov/citz-imb-sso-express/wiki/Directory-Structure)
-- [Scripts](https://github.com/bcgov/citz-imb-sso-express/wiki/Scripts)
+- [Directory Structure](https://github.com/bcgov/citz-imb-sso-express/wiki/Directory-Structure) - Layout of the source code.
+- [Scripts](https://github.com/bcgov/citz-imb-sso-express/wiki/Scripts) - NPM scripts that can be run from root level of the project.
 
 <!-- Link References -->
 [CITZ IMB Common Code]: mailto:citz.codemvp@gov.bc.ca?subject=SSO%20Packages%20Support
